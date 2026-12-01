@@ -1,0 +1,26 @@
+{
+  "generated": true,
+  "total": 24.417,
+  "chapters": [
+    {
+      "id": "tiger-leap",
+      "time": 0.0,
+      "duration": 6.0
+    },
+    {
+      "id": "tiger-walk",
+      "time": 7.0,
+      "duration": 3.0
+    },
+    {
+      "id": "tactical-walk",
+      "time": 11.0,
+      "duration": 3.0
+    },
+    {
+      "id": "argonian-guard",
+      "time": 15.0,
+      "duration": 9.417
+    }
+  ]
+}
